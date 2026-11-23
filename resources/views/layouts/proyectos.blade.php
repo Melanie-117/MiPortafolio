@@ -225,7 +225,7 @@
 
             <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
 
-                {{-- <div class="bg-slate-900/60 border border-slate-800 hover:border-indigo-500/50 rounded-2xl backdrop-blur-sm transition-all duration-500 shadow-xl overflow-hidden flex flex-col justify-between group">
+                <div class="bg-slate-900/60 border border-slate-800 hover:border-indigo-500/50 rounded-2xl backdrop-blur-sm transition-all duration-500 shadow-xl overflow-hidden flex flex-col justify-between group">
                     <div>
                         <!-- Barra superior estilo navegador -->
                         <div class="bg-slate-900/90 px-4 py-3 border-b border-slate-800/80 flex items-center justify-between">
@@ -249,15 +249,12 @@
                         </div>
                     </div>
 
-                    <div class="p-4 bg-slate-900/40 border-t border-slate-800/80 flex items-center gap-5">
-                        <a href="#" target="_blank" class="w-1/2 inline-flex items-center justify-center gap-2 px-4 py-3 rounded-full bg-gradient-to-r from-slate-600 to-slate-700 hover:from-slate-500 hover:to-slate-600 text-white shadow-md hover:scale-105 transition-all text-xs sm:text-sm font-semibold">
-                            <i class="fas fa-layer-group text-xs"></i> Mostrar Lienzo
-                        </a>
-                        <a href="#" target="_blank" class="w-1/2 inline-flex items-center justify-center gap-2 px-4 py-3 rounded-full bg-gradient-to-r from-indigo-600 to-violet-600 hover:from-indigo-500 hover:to-violet-500 text-white shadow-md shadow-indigo-500/20 hover:scale-105 transition-all text-xs sm:text-sm font-semibold">
+                    <div class="p-4 bg-slate-900/40 border-t border-slate-800/80 gap-5">
+                        <a href="https://www.figma.com/proto/758ZrzKp5U8eIzXzmhTGV9/Sin-t%C3%ADtulo?node-id=162-314&t=WTFY4h7lrog6UVtQ-1" target="_blank" class="w-1/2 inline-flex items-center justify-center gap-2 px-4 py-3 rounded-full bg-gradient-to-r from-indigo-600 to-violet-600 hover:from-indigo-500 hover:to-violet-500 text-white shadow-md shadow-indigo-500/20 hover:scale-105 transition-all text-xs sm:text-sm font-semibold">
                             <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" class="w-5 h-5 object-contain" alt="Figma"> Ver Prototipo
                         </a>
                     </div>
-                </div> --}}
+                </div>
 
                 <div class="bg-slate-900/60 border border-slate-800 hover:border-indigo-500/50 rounded-2xl backdrop-blur-sm transition-all duration-500 shadow-xl overflow-hidden flex flex-col justify-between group">
                     <div>
@@ -283,10 +280,7 @@
                         </div>
                     </div>
 
-                    <div class="p-4 bg-slate-900/40 border-t border-slate-800/80 flex items-center gap-5">
-                        <a href="https://www.figma.com/design/758ZrzKp5U8eIzXzmhTGV9/Sin-t%C3%ADtulo?node-id=1-2&t=o3Uk5m4aqpjokQn8-1" target="_blank" class="w-1/2 inline-flex items-center justify-center gap-2 px-4 py-3 rounded-full bg-gradient-to-r from-slate-600 to-slate-700 hover:from-slate-500 hover:to-slate-600 text-white shadow-md hover:scale-105 transition-all text-xs sm:text-sm font-semibold">
-                            <i class="fas fa-layer-group text-xs"></i> Mostrar Lienzo
-                        </a>
+                    <div class="p-4 bg-slate-900/40 border-t border-slate-800/80 gap-5">
                         <a href="https://www.figma.com/proto/758ZrzKp5U8eIzXzmhTGV9/Sin-t%C3%ADtulo?node-id=1-2&t=o3Uk5m4aqpjokQn8-1" target="_blank" class="w-1/2 inline-flex items-center justify-center gap-2 px-4 py-3 rounded-full bg-gradient-to-r from-indigo-600 to-violet-600 hover:from-indigo-500 hover:to-violet-500 text-white shadow-md shadow-indigo-500/20 hover:scale-105 transition-all text-xs sm:text-sm font-semibold">
                             <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" class="w-5 h-5 object-contain" alt="Figma"> Ver Prototipo
                         </a>
