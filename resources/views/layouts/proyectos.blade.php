@@ -286,6 +286,37 @@
                         </a>
                     </div>
                 </div>
+
+                <div class="bg-slate-900/60 border border-slate-800 hover:border-indigo-500/50 rounded-2xl backdrop-blur-sm transition-all duration-500 shadow-xl overflow-hidden flex flex-col justify-between group">
+                    <div>
+                        <!-- Barra superior estilo navegador -->
+                        <div class="bg-slate-900/90 px-4 py-3 border-b border-slate-800/80 flex items-center justify-between">
+                            <div class="flex items-center gap-1.5">
+                                <span class="w-2.5 h-2.5 rounded-full bg-rose-500/80"></span>
+                                <span class="w-2.5 h-2.5 rounded-full bg-amber-500/80"></span>
+                                <span class="w-2.5 h-2.5 rounded-full bg-emerald-500/80"></span>
+                            </div>
+                            <span class="text-[11px] font-mono text-slate-400 bg-slate-950/80 px-3 py-0.5 rounded-md border border-slate-800/80">
+                                https://pagina.com
+                            </span>
+                            <i class="fas fa-close text-xs text-slate-500 group-hover:text-slate-400 transition-colors"></i>
+                        </div>
+                        <div class="relative h-72 overflow-hidden bg-slate-950">
+                            <img src="{{ asset('images/Desktop-3.webp') }}" class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700 ease-out">
+                            <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/20 to-transparent opacity-80 group-hover:opacity-60 transition-opacity"></div>
+                            <div class="absolute bottom-3 left-4 right-4 flex items-center justify-between">
+                                <span class="text-white font-semibold text-sm drop-shadow">Maquetación basica del portafolio</span>
+                                {{-- <span class="text-xs text-pink-300 bg-pink-950/80 border border-pink-500/30 px-2.5 py-0.5 rounded-md backdrop-blur-md">Propuesta</span> --}}
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="p-4 bg-slate-900/40 border-t border-slate-800/80 gap-5">
+                        <a href="https://www.figma.com/proto/758ZrzKp5U8eIzXzmhTGV9/Sin-t%C3%ADtulo?node-id=245-417&t=8T5UwwsXDmN9aaHZ-1" target="_blank" class="w-1/2 inline-flex items-center justify-center gap-2 px-4 py-3 rounded-full bg-gradient-to-r from-indigo-600 to-violet-600 hover:from-indigo-500 hover:to-violet-500 text-white shadow-md shadow-indigo-500/20 hover:scale-105 transition-all text-xs sm:text-sm font-semibold">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" class="w-5 h-5 object-contain" alt="Figma"> Ver Prototipo
+                        </a>
+                    </div>
+                </div>
             </div>
         </div>
     </div>
